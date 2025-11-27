@@ -1,0 +1,18 @@
+[
+  {
+    "nombre": "Sistema de Ventas",
+    "descripcion": "Proyecto para mejorar las ventas",
+    "fechaInicio": "2025-01-10",
+    "fechaFin": "2025-03-10",
+    "usuario": { "id": 1 },
+    "activo": true
+  },
+  {
+    "nombre": "App Delivery",
+    "descripcion": "Aplicación móvil para delivery",
+    "fechaInicio": "2025-02-01",
+    "fechaFin": "2025-06-15",
+    "usuario": { "id": 2 },
+    "activo": true
+  }
+]

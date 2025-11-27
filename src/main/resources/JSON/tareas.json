@@ -1,0 +1,18 @@
+[
+  {
+    "titulo": "Diseño de la Base de Datos",
+    "descripcion": "Crear diagrama ER",
+    "estado": "PENDIENTE",
+    "prioridad": "ALTA",
+    "proyecto": { "id": 1 },
+    "activo": true
+  },
+  {
+    "titulo": "Implementación del Backend",
+    "descripcion": "Crear servicios REST",
+    "estado": "EN_PROGRESO",
+    "prioridad": "MEDIA",
+    "proyecto": { "id": 2 },
+    "activo": true
+  }
+]
